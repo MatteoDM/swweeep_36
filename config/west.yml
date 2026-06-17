@@ -15,7 +15,7 @@ manifest:
     #   import: app/west.yml
     - name: zmk
       remote: zmkfirmware
-      revision: edf5c0814fd3ea202e43aad2d68fd32e882a518c
+      revision: c25e927a2fae915e208a8777ce211a10c658e771
       import: app/west.yml
     # Replace the one above with the commented one below when that branch gets merged
     # into ZMK main, or if you're not using pointing devices for your build.
