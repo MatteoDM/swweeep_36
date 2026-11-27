@@ -2,24 +2,44 @@
 
 ![swweeep](./keymap-drawer/swweeep.svg)
 
-## Ho to build
+## How to build
 
-git clone https://github.com/zmkfirmware/zmk.git
-cd zmk
+### Prerequisites
 
-Need to undestand why If I have another official zephyr repo if I need to duplicate this for zmk ?
+Setup the ZMK environment once (assumes ZMK cloned at `D:\Local_projects\zmk`):
 
-These are steps that seems to be needed in order to compile a zmk keyboard in case we already have a zephyrproject enviroment
-
+```powershell
+cd D:\Local_projects\zmk
 python3 -m venv .venv
-source .venv/bin/activate
+.venv\Scripts\activate
 pip install west
 west update
+```
 
-cd zmk/app
+### Build with VS Code tasks (recommended)
 
-west build -d build/swweeep/right --pristine -b "nice_nano/nrf52840/zmk" -- -DSHIELD=swweeep_right -DZMK_EXTRA_MODULES="D:/Local_projects/swweeep_36"
+Open this repo in VS Code and run **Terminal → Run Task**:
 
-west build -d build/swweeep/left --pristine -b "nice_nano/nrf52840/zmk" -- -DSHIELD=swweeep_left -DZMK_EXTRA_MODULES="D:/Local_projects/swweeep_36"
+| Task               | Description                                   |
+| ------------------ | --------------------------------------------- |
+| `ZMK: Build Left`  | Builds the left half firmware                 |
+| `ZMK: Build Right` | Builds the right half firmware                |
+| `ZMK: Build Reset` | Builds the settings-reset firmware            |
+| `ZMK: Build All`   | Builds all three in sequence (`Ctrl+Shift+B`) |
 
-west build -d build/swweeep/reset --pristine -b "nice_nano/nrf52840/zmk" -- -DSHIELD=settings_reset -DZMK_EXTRA_MODULES="D:/Local_projects/swweeep_36"
+Output `.uf2` files land in `D:\Local_projects\zmk\app\build\swweeep\{left,right,reset}\zephyr\zmk.uf2`.
+
+### Manual commands
+
+Run from `D:\Local_projects\zmk\app`:
+
+```powershell
+# Left
+west build -d build/swweeep/left --pristine -b nice_nano_v2 -- -DSHIELD=swweeep_left "-DZMK_EXTRA_MODULES=D:/Local_projects/swweeep_36"
+
+# Right
+west build -d build/swweeep/right --pristine -b nice_nano_v2 -- -DSHIELD=swweeep_right "-DZMK_EXTRA_MODULES=D:/Local_projects/swweeep_36"
+
+# Settings reset
+west build -d build/swweeep/reset --pristine -b nice_nano_v2 -- -DSHIELD=settings_reset "-DZMK_EXTRA_MODULES=D:/Local_projects/swweeep_36"
+```

@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ZMK: Build Left",
+      "type": "shell",
+      "command": "D:/Local_projects/zmk/.venv/Scripts/python D:/Local_projects/swweeep_36/scripts/build.py left",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "tab": "ZMK Build" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZMK: Build Right",
+      "type": "shell",
+      "command": "D:/Local_projects/zmk/.venv/Scripts/python D:/Local_projects/swweeep_36/scripts/build.py right",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "tab": "ZMK Build" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZMK: Build Reset",
+      "type": "shell",
+      "command": "D:/Local_projects/zmk/.venv/Scripts/python D:/Local_projects/swweeep_36/scripts/build.py reset",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "tab": "ZMK Build" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZMK: Build All",
+      "type": "shell",
+      "command": "D:/Local_projects/zmk/.venv/Scripts/python D:/Local_projects/swweeep_36/scripts/build.py all",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated", "tab": "ZMK Build" },
+      "problemMatcher": []
+    }
+  ]
+}
