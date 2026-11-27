@@ -31,14 +31,14 @@ layers:
   - ','
   - .
   - /
-  - {t: ⌦, h: func}
-  - {t: ⌫, h: sym}
+  - {t: ⌫, h: func}
+  - {t: ⌦, h: sym}
   - {t: ESC, h: num}
   - {t: ⭾, h: nav}
   - {t: ⏎, h: mouse}
   - ␣
   nav:
-  - ↷
+  - REDO
   - HOME
   - ▲
   - END
@@ -58,8 +58,8 @@ layers:
   - CTRL
   - ⌥
   - ⌘
-  - ↶
-  - ✂
+  - UNDO
+  - CUT
   - COPY
   - PASTE
   - {t: ▽, type: trans}
@@ -75,7 +75,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   mouse:
-  - ↷
+  - REDO
   - RIGHT CLICK
   - ▲ MOUSE
   - LEFT CLICK
@@ -95,8 +95,8 @@ layers:
   - ▽ SCROLL
   - ▷ SCROLL
   - {t: ▽, type: trans}
-  - ↶
-  - ✂
+  - UNDO
+  - CUT
   - COPY
   - PASTE
   - {t: ▽, type: trans}
@@ -247,10 +247,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - RESET
+  - RESET
   - {t: ▽, type: trans}
-  - EP TOG
-  - EP ON
-  - EP OFF
+  - {t: ▽, type: trans}
   - OUT USB
   - OUT BLE
   - OUT BLE
