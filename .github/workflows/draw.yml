@@ -4,9 +4,9 @@ on:
   workflow_dispatch:  # can be triggered manually
   push:               # automatically run on changes to following paths
     paths:
-      - "./boards/shields/swweeep/swweeep.keymap"
-      - "./boards/shields/swweeep/swweeep.dtsi"
-      - "./keymap_drawer.config.yaml"
+      - "boards/shields/swweeep/swweeep.keymap"
+      - "boards/shields/swweeep/swweeep.dtsi"
+      - "keymap_drawer_config.yaml"
       # - 'boards/*/*/*.keymap'
 
 jobs:

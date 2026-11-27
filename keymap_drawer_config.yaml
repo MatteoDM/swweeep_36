@@ -235,7 +235,14 @@ parse_config:
     '&bm': '`',
     '&sqm': '''',
     '&dqm': '"',
-    '&lca_tab': 'CTRL+ ⌥+⭾'
+    '&lca_tab': 'CTRL+ ⌥+⭾',
+
+    '&kp LC(Z)': 'UNDO',
+    '&kp LC(Y)': 'REDO',
+    '&kp LC(X)': 'CUT',
+    '&kp LC(C)': 'COPY',
+    '&kp LC(V)': 'PASTE',
+    '&sys_reset': 'RESET'
 
   }
   sticky_label: sticky
@@ -403,8 +410,8 @@ parse_config:
     SPACE: '␣'
     TAB: '⭾'
     ENTER: '⏎'
-    DEL: '⌫'
-    BSPC: '⌦'
+    DEL: '⌦'
+    BSPC: '⌫'
 
     LGUI: '⌘'
     RGUI: '⌘'
