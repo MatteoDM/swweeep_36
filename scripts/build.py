@@ -20,7 +20,8 @@ EXTRA_MODS = str(REPO)
 FIRMWARE   = REPO / "firmware"
 
 TARGETS = {
-    "left":  {"shield": "swweeep_left",   "build_dir": ZMK_APP / "build/swweeep/left"},
+    "left":  {"shield": "swweeep_left",   "build_dir": ZMK_APP / "build/swweeep/left",
+              "snippet": "studio-rpc-usb-uart"},
     "right": {"shield": "swweeep_right",  "build_dir": ZMK_APP / "build/swweeep/right"},
     "reset": {"shield": "settings_reset", "build_dir": ZMK_APP / "build/swweeep/reset"},
 }
@@ -35,6 +36,7 @@ def build(name: str) -> int:
             "-d", str(cfg["build_dir"]),
             "--pristine",
             "-b", "nice_nano_v2",
+            *(["-S", cfg["snippet"]] if "snippet" in cfg else []),
             "--",
             f"-DSHIELD={cfg['shield']}",
             f"-DZMK_EXTRA_MODULES={EXTRA_MODS}",

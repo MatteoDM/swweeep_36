@@ -5,6 +5,8 @@
  */
 
 #include <dt-bindings/zmk/matrix_transform.h>
+// Same 3x5+3 geometry as the Corne 5-column: used by ZMK Studio to draw the keys
+#include <layouts/foostan/corne/5column.dtsi>
 
 // pro_micro 10 (P0.09) and 16 (P0.10) are the nRF52840 NFC pins: switch them
 // to plain GPIO so the keys wired there (Z, X / '.', '/') read reliably
@@ -22,10 +24,15 @@
     };
 };
 
+&foostan_corne_5col_layout {
+    display-name = "swweeep";
+    transform = <&default_transform>;
+};
+
 / {
     chosen {
         zmk,kscan = &kscan0;
-        zmk,matrix_transform = &default_transform;
+        zmk,physical-layout = &foostan_corne_5col_layout;
     };
 
     default_transform: keymap_transform_0 {

@@ -242,7 +242,9 @@ parse_config:
     '&kp LC(X)': 'CUT',
     '&kp LC(C)': 'COPY',
     '&kp LC(V)': 'PASTE',
-    '&sys_reset': 'RESET'
+    '&sys_reset': 'RESET',
+    '&studio_unlock': 'STUDIO UNLOCK',
+    '&bt_clr_hold BT_CLR': 'BT CLR (hold)'
 
   }
   sticky_label: sticky
