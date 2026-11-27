@@ -292,15 +292,15 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 
 /* End Layers Colors */
 </style>
-<g transform="translate(30, 0)" class="layer-default">
-<text x="0" y="28" class="label" id="default">default:</text>
+<g transform="translate(30, 0)" class="layer-Base">
+<text x="0" y="28" class="label" id="Base">Base:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">Q</text>
-<a href="#adj">
-<text x="0" y="18" class="key hold layer-activator">adj</text>
+<a href="#Adjust">
+<text x="0" y="18" class="key hold layer-activator">Adjust</text>
 </a></g>
 <g transform="translate(99, 50)" class="key keypos-1">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
@@ -346,8 +346,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">P</text>
-<a href="#adj">
-<text x="0" y="18" class="key hold layer-activator">adj</text>
+<a href="#Adjust">
+<text x="0" y="18" class="key hold layer-activator">Adjust</text>
 </a></g>
 <g transform="translate(33, 165)" class="key keypos-10">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
@@ -461,36 +461,36 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">⌫</text>
-<a href="#func">
-<text x="0" y="18" class="key hold layer-activator">func</text>
+<a href="#Func">
+<text x="0" y="18" class="key hold layer-activator">Func</text>
 </a></g>
 <g transform="translate(330, 277)" class="key keypos-31">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">⌦</text>
-<a href="#sym">
-<text x="0" y="18" class="key hold layer-activator">sym</text>
+<a href="#Sym">
+<text x="0" y="18" class="key hold layer-activator">Sym</text>
 </a></g>
 <g transform="translate(396, 304)" class="key keypos-32">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">ESC</text>
-<a href="#num">
-<text x="0" y="18" class="key hold layer-activator">num</text>
+<a href="#Num">
+<text x="0" y="18" class="key hold layer-activator">Num</text>
 </a></g>
 <g transform="translate(528, 304)" class="key keypos-33">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">⭾</text>
-<a href="#nav">
-<text x="0" y="18" class="key hold layer-activator">nav</text>
+<a href="#Nav">
+<text x="0" y="18" class="key hold layer-activator">Nav</text>
 </a></g>
 <g transform="translate(594, 277)" class="key keypos-34">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">⏎</text>
-<a href="#mouse">
-<text x="0" y="18" class="key hold layer-activator">mouse</text>
+<a href="#Mouse">
+<text x="0" y="18" class="key hold layer-activator">Mouse</text>
 </a></g>
 <g transform="translate(660, 264)" class="key keypos-35">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
@@ -505,8 +505,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 393)" class="layer-nav">
-<text x="0" y="28" class="label" id="nav">nav:</text>
+<g transform="translate(30, 393)" class="layer-Nav">
+<text x="0" y="28" class="label" id="Nav">Nav:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
@@ -699,8 +699,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 785)" class="layer-mouse">
-<text x="0" y="28" class="label" id="mouse">mouse:</text>
+<g transform="translate(30, 785)" class="layer-Mouse">
+<text x="0" y="28" class="label" id="Mouse">Mouse:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
@@ -925,8 +925,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1178)" class="layer-sym">
-<text x="0" y="28" class="label" id="sym">sym:</text>
+<g transform="translate(30, 1178)" class="layer-Sym">
+<text x="0" y="28" class="label" id="Sym">Sym:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key trans side"/>
@@ -1125,8 +1125,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1570)" class="layer-num">
-<text x="0" y="28" class="label" id="num">num:</text>
+<g transform="translate(30, 1570)" class="layer-Num">
+<text x="0" y="28" class="label" id="Num">Num:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key trans side"/>
@@ -1315,8 +1315,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1963)" class="layer-func">
-<text x="0" y="28" class="label" id="func">func:</text>
+<g transform="translate(30, 1963)" class="layer-Func">
+<text x="0" y="28" class="label" id="Func">Func:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key trans side"/>
@@ -1507,8 +1507,8 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2356)" class="layer-adj">
-<text x="0" y="28" class="label" id="adj">adj:</text>
+<g transform="translate(30, 2356)" class="layer-Adjust">
+<text x="0" y="28" class="label" id="Adjust">Adjust:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(33, 99)" class="key held keypos-0">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key held side"/>
@@ -1583,16 +1583,18 @@ rect.key.layer-hold, rect.key-side.layer-hold {
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key trans"/>
 <text x="0" y="-10" class="key trans tap">▽</text>
 </g>
-<g transform="translate(297, 132)" class="key trans keypos-14">
-<rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key trans side"/>
-<rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key trans"/>
-<text x="0" y="-10" class="key trans tap">▽</text>
+<g transform="translate(297, 132)" class="key keypos-14">
+<rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
+<rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
+<text x="0" y="-10" class="key tap">
+<tspan x="0" dy="-0.42em">STUDIO</tspan><tspan x="0" dy="0.85em">UNLOCK</tspan>
+</text>
 </g>
 <g transform="translate(627, 132)" class="key keypos-15">
 <rect rx="6" ry="6" x="-33" y="-33" width="66" height="66" class="key side"/>
 <rect rx="3" ry="3" x="-27" y="-30" width="54" height="51" class="key"/>
 <text x="0" y="-10" class="key tap">
-<tspan x="0" dy="-0.42em">BT</tspan><tspan x="0" dy="0.85em">CLR</tspan>
+<tspan x="0" dy="-0.85em">BT</tspan><tspan x="0" dy="0.85em">CLR</tspan><tspan x="0" dy="0.85em">(hold)</tspan>
 </text>
 </g>
 <g transform="translate(693, 124)" class="key keypos-16">

@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: swweeep}
 layers:
-  default:
-  - {t: Q, h: adj}
+  Base:
+  - {t: Q, h: Adjust}
   - W
   - E
   - R
@@ -10,7 +10,7 @@ layers:
   - U
   - I
   - O
-  - {t: P, h: adj}
+  - {t: P, h: Adjust}
   - {t: A, h: ⌘}
   - {t: S, h: ⌥}
   - {t: D, h: CTRL}
@@ -31,13 +31,13 @@ layers:
   - ','
   - .
   - /
-  - {t: ⌫, h: func}
-  - {t: ⌦, h: sym}
-  - {t: ESC, h: num}
-  - {t: ⭾, h: nav}
-  - {t: ⏎, h: mouse}
+  - {t: ⌫, h: Func}
+  - {t: ⌦, h: Sym}
+  - {t: ESC, h: Num}
+  - {t: ⭾, h: Nav}
+  - {t: ⏎, h: Mouse}
   - ␣
-  nav:
+  Nav:
   - REDO
   - HOME
   - ▲
@@ -74,7 +74,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  mouse:
+  Mouse:
   - REDO
   - RIGHT CLICK
   - ▲ MOUSE
@@ -111,7 +111,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
-  sym:
+  Sym:
   - {t: ▽, type: trans}
   - '` INTL.'
   - ''' INTL.'
@@ -148,7 +148,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  num:
+  Num:
   - {t: ▽, type: trans}
   - '`'
   - ''''
@@ -185,7 +185,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  func:
+  Func:
   - {t: ▽, type: trans}
   - REWIND
   - ⏸
@@ -222,7 +222,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  adj:
+  Adjust:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -237,8 +237,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - BT CLR
+  - STUDIO UNLOCK
+  - BT CLR (hold)
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
@@ -262,4 +262,4 @@ layers:
 combos:
 - p: [13, 16]
   k: '&caps_word'
-  l: [default, nav, mouse, sym, func, num]
+  l: [Base, Nav, Mouse, Sym, Func, Num]
