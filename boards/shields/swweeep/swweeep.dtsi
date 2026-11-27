@@ -12,6 +12,16 @@
     nfct-pins-as-gpios;
 };
 
+// Nothing is powered from the VCC pin: keep the external power switch
+// (P0.13) permanently off instead of leaving it to the ext-power driver
+&gpio0 {
+    vcc_off {
+        gpio-hog;
+        gpios = <13 GPIO_ACTIVE_HIGH>;
+        output-low;
+    };
+};
+
 / {
     chosen {
         zmk,kscan = &kscan0;
