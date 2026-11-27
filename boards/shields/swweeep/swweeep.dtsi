@@ -6,6 +6,11 @@
 
 #include <dt-bindings/zmk/matrix_transform.h>
 
+// pro_micro 10 (P0.09) and 16 (P0.10) are the nRF52840 NFC pins: switch them
+// to plain GPIO so the keys wired there (Z, X / '.', '/') read reliably
+&uicr {
+    nfct-pins-as-gpios;
+};
 
 / {
     chosen {

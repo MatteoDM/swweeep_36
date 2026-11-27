@@ -18,7 +18,7 @@
 #define ADJ     6
 
 &caps_word {
-    continue-list = <UNDERSCORE MINUS>;
+    continue-list = <UNDERSCORE MINUS BSPC DELETE>;
 };
 
 / {
@@ -40,7 +40,6 @@
             flavor = "tap-preferred";
             tapping-term-ms = <200>;
             quick-tap-ms = <175>;
-            #global-quick-tap;
             bindings = <&mo>, <&kp>;
             display-name = "Layer-Tap";
         };
@@ -63,40 +62,28 @@
             bindings = <&kp>, <&kp>;
             display-name = "Homerow-Shift";
         };
-	    just_left: left_no_mods {
-	          compatible = "zmk,behavior-mod-morph";
-	          label = "JUST_LEFT";
-	          #binding-cells = <0>;
-	          bindings = <&kp LEFT>, <&kp LEFT>;
-	          mods = <(MOD_LSFT|MOD_RSFT|MOD_LCTL|MOD_RCTL|MOD_LALT|MOD_RALT|MOD_LGUI|MOD_RGUI)>;
-	          keep-mods = <0>;
-	    };
     };
 
     macro {
         pair: pair {
-	        label = "PAIR";
-	        compatible = "zmk,behavior-macro-two-param";
+            compatible = "zmk,behavior-macro-two-param";
             #binding-cells = <2>; // Must be 2
-	        bindings = <&macro_param_1to1>, <&kp MACRO_PLACEHOLDER>, <&macro_param_2to1>, <&kp MACRO_PLACEHOLDER> ;
-	    };
+            bindings = <&macro_param_1to1>, <&kp MACRO_PLACEHOLDER>, <&macro_param_2to1>, <&kp MACRO_PLACEHOLDER>;
+        };
 
         sqm: macro_sqm {
-            label = "SQM";
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&pair SQT SPACE>; // Single Quote (')
         };
 
         dqm: macro_dqm {
-            label = "DQM";
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&pair DQT SPACE>; // Double Quote (")
         };
 
         bm: macro_bm {
-            label = "BM";
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&pair GRAVE SPACE>; // Backtick (`)
@@ -130,18 +117,18 @@
 
         nav_layer {
             bindings = <
-    &kp K_REDO &kp HOME  &kp UP     &kp END     &kp PG_UP               &trans     &kp CAPS   &kp KP_NUM &kp INS  &trans
+    &kp LC(Y)  &kp HOME  &kp UP     &kp END     &kp PG_UP               &trans     &kp CAPS   &kp KP_NUM &kp INS  &trans
     &lca_tab   &kp LEFT  &kp DOWN   &kp RIGHT   &kp PG_DN               &kp K_CMENU &kp LSHIFT &kp LCTL   &kp LALT &kp LGUI
-    &kp K_UNDO &kp K_CUT &kp K_COPY &kp K_PASTE &trans                  &trans     &trans     &trans     &trans   &trans
+    &kp LC(Z)  &kp LC(X) &kp LC(C)  &kp LC(V)   &trans                  &trans     &trans     &trans     &trans   &trans
                                     &trans      &trans    &trans &trans &trans     &trans
             >;
         };
 
         mouse_layer {
             bindings = <
-    &kp K_REDO &mkp RCLK      &mmv MOVE_UP   &mkp LCLK       &msc SCRL_UP                    &mkp MCLK &mkp LCLK      &msc SCRL_UP   &mkp RCLK       &kp SLCK
+    &kp LC(Y)  &mkp RCLK     &mmv MOVE_UP   &mkp LCLK       &msc SCRL_UP                    &mkp MCLK &mkp LCLK      &msc SCRL_UP   &mkp RCLK       &kp SLCK
     &kp PSCRN  &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &msc SCRL_DOWN                  &mkp MB4  &msc SCRL_LEFT &msc SCRL_DOWN &msc SCRL_RIGHT &trans
-    &kp K_UNDO &kp K_CUT      &kp K_COPY     &kp K_PASTE     &trans                          &mkp MB5  &trans         &trans         &trans          &trans
+    &kp LC(Z)  &kp LC(X)      &kp LC(C)      &kp LC(V)       &trans                         &mkp MB5  &trans         &trans         &trans          &trans
                                     &mkp LCLK      &mkp RCLK        &trans      &trans &trans    &trans
             >;
         };
